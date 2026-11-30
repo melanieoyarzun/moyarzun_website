@@ -6,7 +6,7 @@ number_categories: 0
 hide_heading_anchors: true
 show_intro: true
 intro: |
-  Soy chilena, pero llevo un poco más de dos años viviendo en Budapest. Vine por un postdoc y terminé enamorándome un poco de la ciudad. Las termas ayudan.
+  Soy chilena. Después de una aventura de dos años y medio en Budapest, donde hice un postdoc en el [Center for Collective Learning](https://centerforcollectivelearning.org/), ahora soy investigadora científica en [CRiSS-LAB](https://criss-lab.com/), Universidad del Desarrollo, Chile. Terminé enamorándome un poco de Budapest. Las termas ayudaron.
 
   Antes de eso pasé la mayor parte de mi vida entre Valparaíso, Concepción y Santiago, donde hice casi toda mi formación. Además viví 8 meses en Toulouse, Francia, y 5 en Millersville, Pennsylvania, en Estados Unidos.
 
@@ -16,7 +16,7 @@ intro: |
 
   Soy investigadora, pero también pasé varios años enseñando economía y ciencia de datos a nivel universitario. Me gustaba enseñar porque significaba convertir ideas complejas en conversaciones a las que otras personas realmente pudieran entrar y apropiarse.
 
-  Hoy trabajo como **Postdoctoral Research Fellow** en el [Center for Collective Learning](https://centerforcollectivelearning.org/) (Corvinus University of Budapest), dirigido por [César Hidalgo](https://cesarhidalgo.com/). También colaboro en el [CRISS Lab](https://criss-lab.com/) de la Universidad del Desarrollo en Chile, donde trabajo junto a [Cristian Candia](https://crcandia.com/) y [Carlos Rodríguez-Sickert](https://investigadores.udd.cl/items/8f2cd90c-9a4c-4487-a9d2-350377d08aac).
+  Actualmente soy **investigadora científica** en [CRiSS-LAB](https://criss-lab.com/), parte del Instituto de Data Science de la Facultad de Ingeniería de la Universidad del Desarrollo, Chile. Trabajo junto a [Cristian Candia](https://crcandia.com/) y [Carlos Rodríguez-Sickert](https://investigadores.udd.cl/items/8f2cd90c-9a4c-4487-a9d2-350377d08aac). Anteriormente fui investigadora postdoctoral en el [Center for Collective Learning](https://centerforcollectivelearning.org/) (Corvinus University of Budapest), dirigido por [César Hidalgo](https://cesarhidalgo.com/).
 
   Mi investigación pregunta cómo las relaciones sociales moldean resultados en salas de clase, mercados laborales y la sociedad en general. Estudio cómo las amistades de niños y niñas afectan el aprendizaje, cómo el diseño de políticas puede remover barreras para la participación laboral femenina y cómo la memoria colectiva y la proximidad cultural moldean la conducta. Mi trabajo se sitúa en la intersección entre **redes sociales, cooperación, desigualdad y política educativa**, y combina métodos computacionales, econometría aplicada y experimentos conductuales.
 

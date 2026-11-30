@@ -30,8 +30,8 @@ enableEmoji = true
 
 [params]
   orgName = "MOW"
-  orgLocal = "Budapest, Hungary"
-  description = "Postdoctoral Research Fellow at CCL Budapest"
+  orgLocal = "Chile"
+  description = "Research Scientist at CRiSS-LAB, Universidad del Desarrollo, Chile"
   favicon = "/img/favicon.ico"
   logo = "/img/melanieoname.png"
   mainSections = ["published"]
@@ -104,7 +104,7 @@ enableEmoji = true
     title = "Melanie Oyarzún"
     weight = 1
     [languages.en.params]
-      description = "Postdoctoral Research Fellow at CCL Budapest"
+      description = "Research Scientist at CRiSS-LAB, Universidad del Desarrollo, Chile"
     [languages.en.menus]
       [[languages.en.menus.header]]
         name = "About"
@@ -148,7 +148,7 @@ enableEmoji = true
     title = "Melanie Oyarzún"
     weight = 2
     [languages.es.params]
-      description = "Investigadora postdoctoral en CCL Budapest"
+      description = "Investigadora científica en CRiSS-LAB, Universidad del Desarrollo, Chile"
     [languages.es.menus]
       [[languages.es.menus.header]]
         name = "Sobre mí"

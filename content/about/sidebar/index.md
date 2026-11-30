@@ -1,14 +1,11 @@
 ---
 author: "Melanie Oyarzun"
 role: |
-  <span class="about-role-label">Postdoc</span><br>
-  <a href="https://centerforcollectivelearning.org">CENTER FOR COLLECTIVE LEARNING</a><br>
-  Corvinus University of Budapest
-  <br><br>
-  <span class="about-role-label">Collaborator ·</span><br>
-  <a href="https://criss-lab.com/">CRISS LAB</a><br>
-  CICS<br>
-  UDD CHILE
+  <span class="about-role-label">Research Scientist</span><br>
+  <a href="https://criss-lab.com/">CRiSS-LAB</a><br>
+  Data Science Institute<br>
+  School of Engineering<br>
+  Universidad del Desarrollo, Chile
 avatar_shape: circle
 show_social_links: true
 ---

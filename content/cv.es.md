@@ -18,9 +18,16 @@ title: CV
 <summary>Cargos académicos</summary>
 
 <div class="cv-entry">
+  <h3><a href="https://criss-lab.com/">CRiSS-LAB</a>, Universidad del Desarrollo</h3>
+  <p class="cv-role">Investigadora científica</p>
+  <p class="cv-note">Instituto de Data Science, Facultad de Ingeniería</p>
+  <p class="cv-meta">Chile · Cargo actual</p>
+</div>
+
+<div class="cv-entry">
   <h3>Center for Collective Learning, Corvinus University of Budapest</h3>
   <p class="cv-role">Investigadora postdoctoral</p>
-  <p class="cv-meta">Budapest, Hungría · Feb 2024 - Presente</p>
+  <p class="cv-meta">Budapest, Hungría · 2024 - 2026</p>
 </div>
 
 <div class="cv-entry">
@@ -123,6 +130,12 @@ title: CV
 
 <details class="cv-section">
 <summary>Publicaciones seleccionadas</summary>
+
+<div class="cv-entry">
+  <h3><a href="/es/published/cultural-proximity-collective-memory/">La proximidad cultural revela una prima local en la memoria colectiva</a></h3>
+  <p class="cv-role">PNAS Nexus · 2026</p>
+  <p class="cv-note"><a href="https://doi.org/10.1093/pnasnexus/pgag308">DOI: 10.1093/pnasnexus/pgag308</a></p>
+</div>
 
 <div class="cv-entry">
   <h3><a href="/es/published/autism-and-reciprocity/">El autismo moldea la integración social y la reciprocidad en salas de clase de educación básica</a></h3>

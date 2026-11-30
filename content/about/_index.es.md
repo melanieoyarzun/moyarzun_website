@@ -3,7 +3,7 @@ cascade:
   headless: false
   hide_heading_anchors: true
 description: |
-  Investigadora en ciencias sociales computacionales, radicada en Budapest.
+  Investigadora científica en CRiSS-LAB, Universidad del Desarrollo, Chile. Estudio las relaciones sociales, el aprendizaje y la desigualdad.
 show_header: false
 sidebar_left: false
 title: Sobre mí

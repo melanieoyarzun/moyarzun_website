@@ -3,7 +3,7 @@ cascade:
   headless: false
   hide_heading_anchors: true
 description: |
-  Researcher in computational social science, based in Budapest.
+  Research Scientist at CRiSS-LAB, Universidad del Desarrollo, Chile. I study social relationships, learning, and inequality.
 show_header: false
 sidebar_left: false
 title: About

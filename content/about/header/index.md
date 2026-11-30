@@ -5,4 +5,4 @@ headline: |
   Hi, I am Melanie.
 ---
 
-Researcher in computational social science, originally from Chile and currently based in Budapest.
+Chilean computational social scientist and Research Scientist at CRiSS-LAB, Universidad del Desarrollo, Chile.

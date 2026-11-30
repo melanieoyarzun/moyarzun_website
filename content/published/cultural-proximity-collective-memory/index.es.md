@@ -8,13 +8,17 @@ excerpt: "Combinando pageviews multilingües de Wikipedia con un experimento glo
 featured: true
 layout: paper-single
 links:
+- icon: book-open
+  icon_pack: fas
+  name: Leer artículo (PNAS Nexus)
+  url: https://doi.org/10.1093/pnasnexus/pgag308
 - icon: gamepad
   icon_pack: fas
   name: Play Pantheon Trivia Game
   url: https://pantheon.world/game/trivia
 show_post_time: false
 show_author_byline: false
-subtitle: "Accepted on PNAS NEXUS - Forthcoming"
+subtitle: "Publicado en PNAS Nexus · 2026"
 tags:
 - collective memory
 - cultural proximity
@@ -27,8 +31,8 @@ title: La proximidad cultural revela una prima local en la memoria colectiva
 
 <div class="paper-citation-box">
 <div class="citation-text">
-<span class="tldr-label">Accepted on PNAS NEXUS - Forthcoming</span><br>
-Macedo, M., Oyarzún, M., Candia, C., & Hidalgo, C. A. (forthcoming). Cultural Proximity Reveals a Local Premium in Collective Memory. <em>PNAS Nexus</em>.
+<span class="tldr-label">Publicado en PNAS Nexus · 2026</span><br>
+Macedo, M., Oyarzún, M., Candia, C., & Hidalgo, C. A. (2026). Cultural Proximity Reveals a Local Premium in Collective Memory. <em>PNAS Nexus</em>. <a href="https://doi.org/10.1093/pnasnexus/pgag308">https://doi.org/10.1093/pnasnexus/pgag308</a>
 </div>
 </div>
 

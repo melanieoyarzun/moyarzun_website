@@ -5,4 +5,4 @@ headline: |
   Hola, soy Melanie.
 ---
 
-Investigadora en ciencias sociales computacionales, nacida en Chile y actualmente radicada en Budapest.
+Investigadora chilena en ciencias sociales computacionales e investigadora científica en CRiSS-LAB, Universidad del Desarrollo, Chile.

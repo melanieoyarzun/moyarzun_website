@@ -8,13 +8,17 @@ excerpt: "Combining multilingual Wikipedia pageviews with a large-scale trivia e
 featured: true
 layout: paper-single
 links:
+- icon: book-open
+  icon_pack: fas
+  name: Read paper (PNAS Nexus)
+  url: https://doi.org/10.1093/pnasnexus/pgag308
 - icon: gamepad
   icon_pack: fas
   name: Play Pantheon Trivia Game
   url: https://pantheon.world/game/trivia
 show_post_time: false
 show_author_byline: false
-subtitle: "Accepted on PNAS NEXUS - Forthcoming"
+subtitle: "Published in PNAS Nexus · 2026"
 tags:
 - collective memory
 - cultural proximity
@@ -27,8 +31,8 @@ title: Cultural Proximity Reveals a Local Premium in Collective Memory
 
 <div class="paper-citation-box">
 <div class="citation-text">
-<span class="tldr-label">Accepted on PNAS NEXUS - Forthcoming</span><br>
-Macedo, M., Oyarzún, M., Candia, C., & Hidalgo, C. A. (forthcoming). Cultural Proximity Reveals a Local Premium in Collective Memory. <em>PNAS Nexus</em>.
+<span class="tldr-label">Published in PNAS Nexus · 2026</span><br>
+Macedo, M., Oyarzún, M., Candia, C., & Hidalgo, C. A. (2026). Cultural Proximity Reveals a Local Premium in Collective Memory. <em>PNAS Nexus</em>. <a href="https://doi.org/10.1093/pnasnexus/pgag308">https://doi.org/10.1093/pnasnexus/pgag308</a>
 </div>
 </div>
 

@@ -18,9 +18,16 @@ title: CV
 <summary>Appointments</summary>
 
 <div class="cv-entry">
+  <h3><a href="https://criss-lab.com/">CRiSS-LAB</a>, Universidad del Desarrollo</h3>
+  <p class="cv-role">Research Scientist</p>
+  <p class="cv-note">Data Science Institute, School of Engineering</p>
+  <p class="cv-meta">Chile · Current appointment</p>
+</div>
+
+<div class="cv-entry">
   <h3>Center for Collective Learning, Corvinus University of Budapest</h3>
   <p class="cv-role">Postdoctoral Research Fellow</p>
-  <p class="cv-meta">Budapest, Hungary · Feb 2024 - Present</p>
+  <p class="cv-meta">Budapest, Hungary · 2024 - 2026</p>
 </div>
 
 <div class="cv-entry">
@@ -123,6 +130,12 @@ title: CV
 
 <details class="cv-section">
 <summary>Selected publications</summary>
+
+<div class="cv-entry">
+  <h3><a href="/published/cultural-proximity-collective-memory/">Cultural Proximity Reveals a Local Premium in Collective Memory</a></h3>
+  <p class="cv-role">PNAS Nexus · 2026</p>
+  <p class="cv-note"><a href="https://doi.org/10.1093/pnasnexus/pgag308">DOI: 10.1093/pnasnexus/pgag308</a></p>
+</div>
 
 <div class="cv-entry">
   <h3><a href="/published/autism-and-reciprocity/">Autism shapes social integration and reciprocity in elementary classrooms</a></h3>
